@@ -1,0 +1,64 @@
+<!--
+  banner.png 的源文件（1280x400，2x 导出为 2560x800）。
+  重新生成（在仓库根目录）：
+    "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu \
+      --user-data-dir=/tmp/chrome-shot --hide-scrollbars --force-device-scale-factor=2 \
+      --window-size=1280,400 --screenshot=banner.png assets/banner.html
+  目录增删条目时，记得同步更新下面的总数和 6 个分组计数。
+-->
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+  @page { margin: 0; }
+  html,body { margin:0; padding:0; }
+  .banner {
+    position: relative; width: 1280px; height: 400px; overflow: hidden;
+    background: radial-gradient(1200px 600px at 8% -10%, #16305A 0%, #0B1729 55%, #080F1C 100%);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+    color: #F4F7FB;
+  }
+  .banner:before {
+    content:""; position:absolute; inset:0;
+    background-image: linear-gradient(rgba(255,255,255,.045) 1px, transparent 1px),
+                      linear-gradient(90deg, rgba(255,255,255,.045) 1px, transparent 1px);
+    background-size: 64px 64px;
+    mask-image: radial-gradient(900px 500px at 30% 40%, #000 0%, transparent 75%);
+  }
+  .accent { position:absolute; top:0; left:0; width:100%; height:4px;
+    background: linear-gradient(90deg,#276DC3 0%, #4C8FE0 35%, rgba(76,143,224,0) 80%); }
+  .inner { position:absolute; inset:0; }
+  .tile { box-sizing:border-box; position:absolute; left:64px; top:109px; width:182px; height:182px; background:#fff; border-radius:30px; padding:18px;
+    box-shadow: 0 24px 60px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.12); flex:none; }
+  .tile img { width:100%; height:100%; object-fit:contain; display:block; }
+  .text { position:absolute; left: 286px; top: 121px; width: 492px; }
+  .title { font-size: 66px; font-weight: 700; letter-spacing: -1.5px; line-height: 1; margin: 0; }
+  .title span { color:#5B9BF0; }
+  .tag { margin: 16px 0 0; font-size: 19px; line-height:1.45; font-weight: 400; color:#AFC3DA; letter-spacing:.2px; }
+  .meta { margin-top: 20px; font-size: 12px; letter-spacing: 2.6px; text-transform: uppercase; color:#6E86A3; }
+  .rule { position:absolute; left: 812px; top: 96px; bottom: 96px; width:1px; background: linear-gradient(180deg, rgba(255,255,255,0), rgba(255,255,255,.16), rgba(255,255,255,0)); }
+  .grid { width: 372px; display:grid; grid-template-columns: 1fr 1fr; gap: 30px 40px; }
+  .stat .n { font-size: 30px; font-weight: 650; color:#F4F7FB; line-height:1; }
+  .stat .l { margin-top: 7px; font-size: 10.5px; letter-spacing: 1.6px; text-transform: uppercase; color:#7E96B4; }
+</style></head>
+<body>
+<div class="banner">
+  <div class="accent"></div>
+  <div class="inner">
+    <div class="tile"><img src="../Rlogonew.png" alt="R"></div>
+    <div class="text">
+      <div class="title">Road<span>2</span>R</div>
+      <div class="tag">A field guide to R for data science,<br>statistics, and bioinformatics.</div>
+      <div class="meta">314 packages &nbsp;·&nbsp; 17 topics &nbsp;·&nbsp; 4 workflow maps</div>
+    </div>
+  </div>
+  <div class="rule"></div>
+  <div class="grid" style="position:absolute; left: 848px; top: 99px;">
+    <div class="stat"><div class="n">38</div><div class="l">Work with data</div></div>
+    <div class="stat"><div class="n">62</div><div class="l">See the data</div></div>
+    <div class="stat"><div class="n">32</div><div class="l">Analyze</div></div>
+    <div class="stat"><div class="n">73</div><div class="l">Build &amp; share</div></div>
+    <div class="stat"><div class="n">67</div><div class="l">Learn</div></div>
+    <div class="stat"><div class="n">42</div><div class="l">Biology</div></div>
+  </div>
+</div>
+</body></html>

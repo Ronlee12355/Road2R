@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-<a href="#package-catalog"><img src="https://img.shields.io/badge/packages-313-276DC3?style=flat-square&amp;labelColor=0B1F3A" alt="313 packages"></a>
+<a href="#package-catalog"><img src="https://img.shields.io/badge/packages-314-276DC3?style=flat-square&amp;labelColor=0B1F3A" alt="314 packages"></a>
 <a href="#contents"><img src="https://img.shields.io/badge/topics-17-2A9D8F?style=flat-square&amp;labelColor=0B1F3A" alt="17 topics"></a>
 <a href="#the-four-maps"><img src="https://img.shields.io/badge/maps-4-6C5CE7?style=flat-square&amp;labelColor=0B1F3A" alt="4 workflow maps"></a>
 <a href="https://github.com/Ronlee12355/Road2R/stargazers"><img src="https://img.shields.io/github/stars/Ronlee12355/Road2R?style=flat-square&amp;labelColor=0B1F3A&amp;color=E9B44B" alt="GitHub stars"></a>
@@ -18,7 +18,7 @@ Road2R is a curated collection of R resources for people who work with data — 
 
 It began as a list of the most popular packages on CRAN. It has since grown into a map of the wider ecosystem: data wrangling, visualization, machine learning, text mining, time series, package development, and the bioinformatics and single-cell tooling that R does so well.
 
-- **The catalog** — 313 packages across 17 topics, each with a link and a one-line note on what it does.
+- **The catalog** — 314 packages across 17 topics, each with a link and a one-line note on what it does.
 - **The maps** — four workflow diagrams for data science, text mining, R package development, and modeling.
 - **The reading room** — books, courses, blogs, and cheat sheets for going deeper.
 
@@ -442,7 +442,7 @@ Seventeen shelves, arranged from the everyday verbs of data work to the speciali
 
 ### Bioinformatics
 
-> **32 packages** · Omics data, cancer subtyping, and the analysis in between.
+> **33 packages** · Omics data, cancer subtyping, and the analysis in between.
 
 - **[CMSclassifier](https://github.com/Sage-Bionetworks/CMSclassifier)** — An R package and an example data set are provided to run the CMSclassifier.
 - **[CMScaller](https://github.com/peterawe/CMScaller)** — an R package for consensus molecular subtyping of colorectal cancer pre-clinical models.
@@ -450,6 +450,7 @@ Seventeen shelves, arranged from the everyday verbs of data work to the speciali
 - **[CancerSubtypes](http://bioconductor.org/packages/release/bioc/html/CancerSubtypes.html)** — Cancer subtypes identification, validation and visualization based on multiple genomic data sets.
 - **[consensusOV](https://bioconductor.org/packages/release/bioc/html/consensusOV.html)** — Gene expression-based subtype classification for high-grade serous ovarian cancer.
 - **[ConsensusClusterPlus](https://bioconductor.org/packages/release/bioc/html/ConsensusClusterPlus.html)** — ConsensusClusterPlus: a class discovery tool with confidence assessments and item tracking.
+- **[cola](https://github.com/jokergoo/cola)** — cola: A General Framework for Consensus Partitioning.
 - **[WGCNA](http://www.genetics.ucla.edu/labs/horvath/CoexpressionNetwork/Rpackages/WGCNA)** — WGCNA: an R package for weighted correlation network analysis.
 - **[ImmuLncRNA](http://bio-bigdata.hrbmu.edu.cn/ImmLnc/jt-download.jsp)** — The R package 'ImmulancRNA' contains 3 method which can caculate the tumor purity, partial correlation coefficient and identify the lncRNA-pathway pairs.
 - **[randomForestSRC](https://www.randomforestsrc.org/articles/getstarted.html)** — R-package for random forest analysis of regression, classification, survival and more.
@@ -468,13 +469,13 @@ Seventeen shelves, arranged from the everyday verbs of data work to the speciali
 - **[RedeR](https://bioconductor.org/packages/release/bioc/html/RedeR.html)** — Interactive visualization and manipulation of nested networks.
 - **[GCclassifier](https://github.com/Ronlee12355/GCclassifier)** — GCclassifier: an R package for the prediction of molecular subtypes of gastric cancer.
 - **[immunedeconv](https://github.com/omnideconv/immunedeconv)** — an R package for unified access to computational methods for estimating immune cell fractions from bulk RNA sequencing data.
+- **[IOBR](https://github.com/IOBR/IOBR)** — comprehensive analysis of tumor microenvironment and immuno-oncology signatures.
 - **[NbClust](https://cran.r-project.org/web/packages/NbClust/index.html)** — NbClust: An R Package for Determining the Relevant Number of Clusters in a Data Set.
 - **[BLCAsubtyping](https://github.com/cit-bioinfo/BLCAsubtyping)** — Transcriptomic tools to classify bladder tumours according to six published molecular classifications.
 - **[consensusMIBC](https://github.com/cit-bioinfo/consensusMIBC)** — This package implements a nearest-centroid transcriptomic classifier, that assigns class labels according to the consensus molecular classification of Muscle-Invasive Bladder Cancer (Manuscript submitted). The consensus classification identifies 6 molecular classes : Luminal Papillary (LumP), Luminal Non Specified (LumNS), Luminal Unstable (LumU), Stroma-rich, Basal/Squamous (Ba/Sq), Neuroendocrine-like (NE-like).
 - **[classifyNMIBC](https://github.com/sialindskrog/classifyNMIBC)** — This package implements a Pearson nearest-centroid classifier that assigns class labels to single samples according to the four transcriptomic UROMOL2021 classes of non-muscle-invasive bladder cancer (NMIBC): class 1, class 2a, class 2b and class 3.
 - **[oncoPredict](https://github.com/HuangLabUMN/oncoPredict/tree/main)** — Predict Response from Expression Data and Identify Cell line/Clinical Targets and Trends.
 - **[Mime](https://github.com/l-magnificence/Mime)** — Mime: A flexible machine-learning framework to construct and visualize models for clinical characteristics prediction and feature selection.
-- **[cola](https://github.com/jokergoo/cola)** — cola: A General Framework for Consensus Partitioning.
 - **[HNSCclassifier](https://github.com/JLI-CBB/HNSCclassifier)** — An R package for robust molecular subtype classification of Head and Neck Squamous Cell Carcinoma (HNSC).
 
 ### Single-Cell
